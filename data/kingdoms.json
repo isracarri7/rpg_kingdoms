@@ -1,0 +1,242 @@
+{
+  "kingdoms": [
+    {
+      "id": "valdhelm",
+      "name": "Valdhelm",
+      "display_name": "Reino de Valdhelm",
+      "biome": "mountain",
+      "capital": "Crestahierro",
+      "villages": ["Fondo de Brasa", "Paso Helado"],
+      "culture": "militarista",
+      "description": "Reino de las montañas nevadas. Sociedad militarista donde el honor y la fuerza lo son todo. Desconfían de extranjeros.",
+      "economy": {
+        "primary_exports": ["iron", "dark_steel", "gems", "stone", "weapons", "armor"],
+        "primary_imports": ["grain", "food", "herbs", "salt", "fish"],
+        "base_production": {
+          "iron": 80,
+          "dark_steel": 15,
+          "gems": 10,
+          "stone": 100,
+          "copper": 50
+        },
+        "base_consumption": {
+          "grain": 60,
+          "food": 40,
+          "herbs": 20
+        },
+        "treasury": 5000,
+        "population": 12000
+      },
+      "initial_relations": {
+        "sorvenna": 10,
+        "kelmara": 30,
+        "ashenmoor": -40,
+        "tierras_libres": 0
+      },
+      "government": {
+        "ruler_title": "Rey",
+        "ruler_name": "Thandor IV",
+        "ruler_description": "Anciano y enfermo. Sucesión disputada entre Sigrid (guerrera) y Halvar (diplomático).",
+        "succession_crisis": true
+      },
+      "personality": {
+        "openness_to_strangers": -30,
+        "respect_for_strength": 80,
+        "respect_for_wealth": 20,
+        "respect_for_knowledge": 30,
+        "corruption_level": 10
+      },
+      "map_position": {"x": 200, "y": 50}
+    },
+    {
+      "id": "sorvenna",
+      "name": "Sorvenna",
+      "display_name": "Reino de Sorvenna",
+      "biome": "forest",
+      "capital": "Raíz Verde",
+      "villages": ["Claro de Luna", "Puente Viejo"],
+      "culture": "sabia",
+      "description": "Reino del bosque antiguo. Sociedad que valora el conocimiento y la naturaleza. Acogedores pero misteriosos.",
+      "economy": {
+        "primary_exports": ["elven_wood", "herbs", "potions", "dyes", "pelts", "magic_sap"],
+        "primary_imports": ["iron", "stone", "grain", "salt"],
+        "base_production": {
+          "elven_wood": 70,
+          "herbs": 100,
+          "magic_sap": 15,
+          "dyes": 40,
+          "pelts": 50
+        },
+        "base_consumption": {
+          "iron": 30,
+          "grain": 50,
+          "stone": 20
+        },
+        "treasury": 4000,
+        "population": 9000
+      },
+      "initial_relations": {
+        "valdhelm": 10,
+        "kelmara": 20,
+        "ashenmoor": -10,
+        "tierras_libres": 15
+      },
+      "government": {
+        "ruler_title": "Archimaga del Consejo",
+        "ruler_name": "Lirael",
+        "ruler_description": "Consejo de Sabios liderado por Lirael. Sin rey formal pero con poder complejo.",
+        "succession_crisis": false
+      },
+      "personality": {
+        "openness_to_strangers": 20,
+        "respect_for_strength": 20,
+        "respect_for_wealth": 10,
+        "respect_for_knowledge": 90,
+        "corruption_level": 15
+      },
+      "map_position": {"x": 80, "y": 200}
+    },
+    {
+      "id": "kelmara",
+      "name": "Kelmara",
+      "display_name": "Reino de Kelmara",
+      "biome": "plains",
+      "capital": "Puerto Dorado",
+      "villages": ["Villa Surco", "Camino del Vino"],
+      "culture": "comerciante",
+      "description": "El granero del mundo. Sociedad comerciante y festiva. Amigables y abiertos, pero todo tiene un precio.",
+      "economy": {
+        "primary_exports": ["grain", "livestock", "wine", "textiles", "horses", "food"],
+        "primary_imports": ["iron", "gems", "weapons", "herbs", "salt", "fish"],
+        "base_production": {
+          "grain": 150,
+          "livestock": 80,
+          "wine": 40,
+          "textiles": 60,
+          "horses": 20
+        },
+        "base_consumption": {
+          "iron": 40,
+          "herbs": 30,
+          "salt": 30,
+          "weapons": 10
+        },
+        "treasury": 8000,
+        "population": 18000
+      },
+      "initial_relations": {
+        "valdhelm": 30,
+        "sorvenna": 20,
+        "ashenmoor": 5,
+        "tierras_libres": 25
+      },
+      "government": {
+        "ruler_title": "Rey",
+        "ruler_name": "Aldric 'El Mercader'",
+        "ruler_description": "Pragmático y ambicioso. Casado con noble de Valdhelm. Todo es negociable.",
+        "succession_crisis": false
+      },
+      "personality": {
+        "openness_to_strangers": 70,
+        "respect_for_strength": 30,
+        "respect_for_wealth": 90,
+        "respect_for_knowledge": 40,
+        "corruption_level": 60
+      },
+      "map_position": {"x": 320, "y": 200}
+    },
+    {
+      "id": "ashenmoor",
+      "name": "Ashenmoor",
+      "display_name": "Reino de Ashenmoor",
+      "biome": "swamp",
+      "capital": "Mareaoscura",
+      "villages": ["Los Pilares", "Bahía Rota"],
+      "culture": "superviviente",
+      "description": "Ciudad portuaria y pantanosa. Pragmáticos y supervivientes. No juzgan tu pasado si eres útil.",
+      "economy": {
+        "primary_exports": ["salt", "fish", "pearls", "coral", "poison", "exotic_spices"],
+        "primary_imports": ["grain", "iron", "stone", "textiles", "wood"],
+        "base_production": {
+          "salt": 100,
+          "fish": 120,
+          "pearls": 10,
+          "coral": 20,
+          "poison": 15,
+          "exotic_spices": 25
+        },
+        "base_consumption": {
+          "grain": 70,
+          "iron": 30,
+          "wood": 40
+        },
+        "treasury": 6000,
+        "population": 11000
+      },
+      "initial_relations": {
+        "valdhelm": -40,
+        "sorvenna": -10,
+        "kelmara": 5,
+        "tierras_libres": 10
+      },
+      "government": {
+        "ruler_title": "Reina",
+        "ruler_name": "Nerissa",
+        "ruler_description": "Inteligente y despiadada. Usa espías y venenos más que ejércitos.",
+        "succession_crisis": false
+      },
+      "personality": {
+        "openness_to_strangers": 50,
+        "respect_for_strength": 40,
+        "respect_for_wealth": 70,
+        "respect_for_knowledge": 50,
+        "corruption_level": 75
+      },
+      "map_position": {"x": 200, "y": 350}
+    },
+    {
+      "id": "tierras_libres",
+      "name": "Tierras Libres",
+      "display_name": "Las Tierras Libres",
+      "biome": "mixed",
+      "capital": "Cruce de Caminos",
+      "villages": ["Campamento Errante"],
+      "culture": "libre",
+      "description": "Zona neutral. Refugio de bandidos, aventureros y exiliados. Ley del más fuerte o del más rico.",
+      "economy": {
+        "primary_exports": ["mercenary_services", "stolen_goods", "information"],
+        "primary_imports": ["food", "weapons", "grain"],
+        "base_production": {
+          "grain": 10,
+          "iron": 10
+        },
+        "base_consumption": {
+          "food": 30,
+          "grain": 20
+        },
+        "treasury": 1000,
+        "population": 3000
+      },
+      "initial_relations": {
+        "valdhelm": 0,
+        "sorvenna": 15,
+        "kelmara": 25,
+        "ashenmoor": 10
+      },
+      "government": {
+        "ruler_title": "Ninguno",
+        "ruler_name": "",
+        "ruler_description": "Sin gobierno formal.",
+        "succession_crisis": false
+      },
+      "personality": {
+        "openness_to_strangers": 80,
+        "respect_for_strength": 70,
+        "respect_for_wealth": 60,
+        "respect_for_knowledge": 20,
+        "corruption_level": 90
+      },
+      "map_position": {"x": 200, "y": 200}
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Carpeta para archivos de diálogo por NPC.
+Formato: {npc_id}.json
+Se usará Dialogic 2 para Godot 4.
+
+Ejemplo de estructura de archivo de diálogo:
+- brok.json
+- marta.json
+- helga.json
+- etc.

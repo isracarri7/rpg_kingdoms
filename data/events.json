@@ -1,0 +1,158 @@
+{
+  "world_events": [
+    {
+      "id": "drought_kelmara",
+      "name": "Sequía en Kelmara",
+      "description": "Una sequía azota los campos de Kelmara. La producción de grano cae drásticamente.",
+      "trigger": "random",
+      "probability_per_week": 0.02,
+      "cooldown_weeks": 20,
+      "duration_weeks_min": 2,
+      "duration_weeks_max": 4,
+      "affected_kingdom": "kelmara",
+      "economic_effects": {
+        "grain": {"supply_multiplier": 0.3, "price_multiplier": 3.0},
+        "food": {"supply_multiplier": 0.5, "price_multiplier": 2.0},
+        "livestock": {"supply_multiplier": 0.7, "price_multiplier": 1.5}
+      },
+      "diplomacy_effects": {},
+      "player_opportunity": "Comprar grano antes del pico y venderlo durante la sequía",
+      "visual_effect": "drought_overlay"
+    },
+    {
+      "id": "mine_collapse_valdhelm",
+      "name": "Derrumbe de Mina en Valdhelm",
+      "description": "Las minas principales de Valdhelm colapsan. La producción de minerales se detiene.",
+      "trigger": "random",
+      "probability_per_week": 0.015,
+      "cooldown_weeks": 15,
+      "duration_weeks_min": 3,
+      "duration_weeks_max": 6,
+      "affected_kingdom": "valdhelm",
+      "economic_effects": {
+        "iron": {"supply_multiplier": 0.2, "price_multiplier": 2.5},
+        "dark_steel": {"supply_multiplier": 0.0, "price_multiplier": 5.0},
+        "gems": {"supply_multiplier": 0.1, "price_multiplier": 3.0}
+      },
+      "diplomacy_effects": {"kelmara": -5},
+      "player_opportunity": "Proveer minerales de emergencia, ganando relación con Valdhelm",
+      "visual_effect": "smoke_valdhelm"
+    },
+    {
+      "id": "plague_sorvenna",
+      "name": "Plaga en Sorvenna",
+      "description": "Una plaga misteriosa afecta los bosques de Sorvenna. Las hierbas medicinales escasean.",
+      "trigger": "random",
+      "probability_per_week": 0.01,
+      "cooldown_weeks": 25,
+      "duration_weeks_min": 2,
+      "duration_weeks_max": 3,
+      "affected_kingdom": "sorvenna",
+      "economic_effects": {
+        "herbs": {"supply_multiplier": 0.1, "price_multiplier": 3.0},
+        "magic_sap": {"supply_multiplier": 0.2, "price_multiplier": 2.5},
+        "elven_wood": {"supply_multiplier": 0.5, "price_multiplier": 1.5}
+      },
+      "diplomacy_effects": {},
+      "player_opportunity": "Traer hierbas de otros reinos para ganar relación con Sorvenna",
+      "visual_effect": "plague_overlay"
+    },
+    {
+      "id": "storm_ashenmoor",
+      "name": "Tormenta en Ashenmoor",
+      "description": "Tormenta marítima cierra las rutas de pesca y comercio de Ashenmoor.",
+      "trigger": "random",
+      "probability_per_week": 0.025,
+      "cooldown_weeks": 10,
+      "duration_weeks_min": 1,
+      "duration_weeks_max": 2,
+      "affected_kingdom": "ashenmoor",
+      "economic_effects": {
+        "fish": {"supply_multiplier": 0.1, "price_multiplier": 3.0},
+        "salt": {"supply_multiplier": 0.3, "price_multiplier": 2.0},
+        "pearls": {"supply_multiplier": 0.0, "price_multiplier": 4.0}
+      },
+      "diplomacy_effects": {},
+      "player_opportunity": "Stocks de sal y pescado antes de la tormenta",
+      "visual_effect": "storm_overlay"
+    },
+    {
+      "id": "trade_fair",
+      "name": "Feria Comercial",
+      "description": "Gran feria comercial en las Tierras Libres. Todos los reinos participan con descuentos.",
+      "trigger": "seasonal",
+      "season": "summer",
+      "duration_weeks": 1,
+      "affected_kingdom": "tierras_libres",
+      "economic_effects": {
+        "all": {"price_multiplier": 0.85}
+      },
+      "diplomacy_effects": {"all_positive": 5},
+      "player_opportunity": "Comprar en masa con descuento durante la feria",
+      "visual_effect": "festival_overlay"
+    },
+    {
+      "id": "diplomatic_tension_valdhelm_ashenmoor",
+      "name": "Tensión Diplomática: Valdhelm-Ashenmoor",
+      "description": "Las tensiones entre Valdhelm y Ashenmoor aumentan. El comercio entre ellos está en riesgo.",
+      "trigger": "condition",
+      "condition": "valdhelm_ashenmoor_relation < -60",
+      "duration_weeks_min": 4,
+      "duration_weeks_max": 12,
+      "economic_effects": {
+        "iron": {"price_multiplier": 1.3},
+        "salt": {"price_multiplier": 1.3},
+        "weapons": {"price_multiplier": 1.5}
+      },
+      "diplomacy_effects": {"valdhelm_ashenmoor": -10},
+      "escalation_event": "war_valdhelm_ashenmoor",
+      "player_opportunity": "Mediar entre reinos para ganar relación con ambos",
+      "visual_effect": "war_drums"
+    },
+    {
+      "id": "war_valdhelm_ashenmoor",
+      "name": "GUERRA: Valdhelm vs Ashenmoor",
+      "description": "La guerra estalla entre Valdhelm y Ashenmoor. El mundo cambia.",
+      "trigger": "escalation",
+      "escalates_from": "diplomatic_tension_valdhelm_ashenmoor",
+      "condition": "valdhelm_ashenmoor_relation <= -90",
+      "duration_weeks_min": 8,
+      "duration_weeks_max": 30,
+      "economic_effects": {
+        "weapons": {"price_multiplier": 3.0, "demand_multiplier": 2.5},
+        "iron": {"price_multiplier": 2.0},
+        "dark_steel": {"price_multiplier": 4.0},
+        "food": {"price_multiplier": 1.8},
+        "salt": {"price_multiplier": 2.5},
+        "fish": {"price_multiplier": 2.0}
+      },
+      "diplomacy_effects": {"valdhelm_ashenmoor": -100, "kelmara_both": -20, "sorvenna_both": -10},
+      "frontier_closed": ["valdhelm_ashenmoor"],
+      "player_opportunity": "Vender armas a ambos bandos, mediar por enorme recompensa, o unirse a un ejército",
+      "visual_effect": "war_overlay"
+    },
+    {
+      "id": "diplomatic_marriage",
+      "name": "Alianza Matrimonial",
+      "description": "Dos reinos forman una alianza mediante matrimonio entre sus nobles.",
+      "trigger": "scripted",
+      "economic_effects": {
+        "trade_bonus": 0.15
+      },
+      "diplomacy_effects": {"kingdoms_involved": 25},
+      "duration": "permanent"
+    },
+    {
+      "id": "political_assassination",
+      "name": "Asesinato Político",
+      "description": "Un personaje importante ha sido asesinado. Las relaciones entre reinos se deterioran.",
+      "trigger": "player_action_or_scripted",
+      "economic_effects": {
+        "all": {"price_multiplier": 1.1, "uncertainty_multiplier": 1.3}
+      },
+      "diplomacy_effects": {"related_kingdoms": -30},
+      "duration": "permanent",
+      "player_opportunity": "Investigar el asesinato para ganar influencia política"
+    }
+  ]
+}

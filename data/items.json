@@ -1,0 +1,49 @@
+{
+  "weapons": [
+    {"id": "wooden_sword", "name": "Espada de Madera", "type": "sword", "tier": 1, "damage": 5, "speed": "medium", "range": "short", "stat_req": {"FUE": 1}, "materials": {"wood": 3, "leather": 1}, "base_price": 15},
+    {"id": "iron_sword", "name": "Espada de Hierro", "type": "sword", "tier": 2, "damage": 12, "speed": "medium", "range": "short", "stat_req": {"FUE": 5}, "materials": {"iron": 4, "wood": 1}, "base_price": 80, "stat_bonus": {"FUE": 0}},
+    {"id": "steel_sword", "name": "Espada de Acero", "type": "sword", "tier": 3, "damage": 20, "speed": "medium", "range": "short", "stat_req": {"FUE": 10}, "materials": {"iron": 6, "copper": 2}, "base_price": 200},
+    {"id": "elven_sword", "name": "Espada Élfica", "type": "sword", "tier": 4, "damage": 28, "speed": "fast", "range": "short", "stat_req": {"FUE": 15, "DES": 10}, "materials": {"iron": 5, "elven_wood": 3, "magic_sap": 1}, "base_price": 500},
+    {"id": "dark_steel_sword", "name": "Espada de Acero Oscuro", "type": "sword", "tier": 5, "damage": 40, "speed": "medium", "range": "short", "stat_req": {"FUE": 20}, "materials": {"dark_steel": 5}, "base_price": 1200, "special_effect": "armor_piercing"},
+    {"id": "coral_sword", "name": "Espada de Coral Encantado", "type": "sword", "tier": 6, "damage": 35, "speed": "fast", "range": "short", "stat_req": {"FUE": 15, "INT": 15}, "materials": {"coral": 4, "magic_sap": 2}, "base_price": 1500, "special_effect": "magic_damage"},
+
+    {"id": "iron_axe", "name": "Hacha de Hierro", "type": "axe", "tier": 2, "damage": 18, "speed": "slow", "range": "short", "stat_req": {"FUE": 8}, "materials": {"iron": 5, "wood": 2}, "base_price": 90},
+    {"id": "iron_dagger", "name": "Daga de Hierro", "type": "dagger", "tier": 2, "damage": 8, "speed": "fast", "range": "very_short", "stat_req": {"DES": 5}, "materials": {"iron": 2, "leather": 1}, "base_price": 45},
+    {"id": "iron_spear", "name": "Lanza de Hierro", "type": "spear", "tier": 2, "damage": 14, "speed": "medium", "range": "medium", "stat_req": {"FUE": 5, "DES": 3}, "materials": {"iron": 3, "wood": 3}, "base_price": 70},
+    {"id": "wooden_bow", "name": "Arco de Madera", "type": "bow", "tier": 1, "damage": 6, "speed": "medium", "range": "long", "stat_req": {"DES": 5}, "materials": {"wood": 4, "leather": 2}, "base_price": 35},
+    {"id": "elven_bow", "name": "Arco Élfico", "type": "bow", "tier": 4, "damage": 24, "speed": "medium", "range": "long", "stat_req": {"DES": 15}, "materials": {"elven_wood": 5, "magic_sap": 1}, "base_price": 450},
+    {"id": "wooden_staff", "name": "Bastón de Madera", "type": "staff", "tier": 1, "damage": 4, "speed": "slow", "range": "medium", "stat_req": {"INT": 5}, "materials": {"wood": 3}, "base_price": 20},
+    {"id": "elven_staff", "name": "Bastón Élfico", "type": "staff", "tier": 4, "damage": 30, "speed": "slow", "range": "medium", "stat_req": {"INT": 15}, "materials": {"elven_wood": 3, "magic_sap": 3}, "base_price": 600}
+  ],
+  "armor": [
+    {"id": "leather_armor", "name": "Armadura de Cuero", "type": "armor", "tier": 1, "defense": 5, "weight_penalty": 0, "stat_req": {}, "materials": {"leather": 6}, "base_price": 40},
+    {"id": "iron_armor", "name": "Armadura de Hierro", "type": "armor", "tier": 2, "defense": 15, "weight_penalty": 5, "stat_req": {"FUE": 5}, "materials": {"iron": 10, "leather": 3}, "base_price": 180},
+    {"id": "steel_armor", "name": "Armadura de Acero", "type": "armor", "tier": 3, "defense": 25, "weight_penalty": 10, "stat_req": {"FUE": 10}, "materials": {"iron": 15, "copper": 5}, "base_price": 400},
+    {"id": "elven_steel_armor", "name": "Armadura de Acero Élfico", "type": "armor", "tier": 4, "defense": 32, "weight_penalty": 5, "stat_req": {"FUE": 12, "INT": 8}, "materials": {"iron": 10, "elven_wood": 5, "magic_sap": 2}, "base_price": 900, "special_effect": "magic_resistance"},
+    {"id": "dark_steel_armor", "name": "Armadura de Acero Oscuro", "type": "armor", "tier": 5, "defense": 45, "weight_penalty": 8, "stat_req": {"FUE": 20}, "materials": {"dark_steel": 8}, "base_price": 2000, "special_effect": "damage_reduction"},
+    {"id": "coral_armor", "name": "Armadura de Coral", "type": "armor", "tier": 6, "defense": 38, "weight_penalty": 3, "stat_req": {"FUE": 10, "INT": 15}, "materials": {"coral": 8, "magic_sap": 3}, "base_price": 2500, "special_effect": "poison_immunity"}
+  ],
+  "tools": [
+    {"id": "basic_axe", "name": "Hacha de Leñador", "type": "tool", "use": "logging", "tier": 1, "materials": {"wood": 2, "iron": 1}, "base_price": 20},
+    {"id": "basic_pickaxe", "name": "Pico de Minero", "type": "tool", "use": "mining", "tier": 1, "materials": {"wood": 2, "iron": 2}, "base_price": 25},
+    {"id": "basic_scythe", "name": "Hoz Básica", "type": "tool", "use": "farming", "tier": 1, "materials": {"wood": 1, "iron": 2}, "base_price": 18},
+    {"id": "fishing_rod", "name": "Caña de Pescar", "type": "tool", "use": "fishing", "tier": 1, "materials": {"wood": 3, "leather": 1}, "base_price": 15},
+    {"id": "iron_pickaxe", "name": "Pico de Hierro", "type": "tool", "use": "mining", "tier": 2, "materials": {"wood": 2, "iron": 4}, "base_price": 60}
+  ],
+  "consumables": [
+    {"id": "health_potion_small", "name": "Poción de Vida Pequeña", "type": "potion", "effect": "heal", "amount": 30, "materials": {"herbs": 2}, "base_price": 15},
+    {"id": "health_potion_medium", "name": "Poción de Vida", "type": "potion", "effect": "heal", "amount": 75, "materials": {"herbs": 4, "magic_sap": 1}, "base_price": 40},
+    {"id": "stamina_potion", "name": "Poción de Stamina", "type": "potion", "effect": "restore_stamina", "amount": 50, "materials": {"herbs": 3, "grain": 1}, "base_price": 20},
+    {"id": "strength_potion", "name": "Poción de Fuerza", "type": "potion", "effect": "buff_strength", "duration": 120, "amount": 5, "materials": {"herbs": 3, "magic_sap": 1}, "base_price": 35},
+    {"id": "poison_vial", "name": "Vial de Veneno", "type": "consumable", "effect": "weapon_poison", "duration": 60, "materials": {"poison": 2, "salt": 1}, "base_price": 50},
+    {"id": "bread", "name": "Pan", "type": "food", "effect": "heal", "amount": 10, "materials": {"grain": 2}, "base_price": 4},
+    {"id": "cooked_fish", "name": "Pescado Cocinado", "type": "food", "effect": "heal", "amount": 15, "materials": {"fish": 1, "salt": 1}, "base_price": 8}
+  ],
+  "gifts": [
+    {"id": "bouquet", "name": "Ramo de Flores", "type": "gift", "base_price": 10, "relation_bonus": 5, "preferred_by": ["romantics", "nature_lovers"]},
+    {"id": "rare_gem", "name": "Gema Rara", "type": "gift", "base_price": 80, "relation_bonus": 12, "preferred_by": ["nobles", "merchants"]},
+    {"id": "fine_wine", "name": "Vino Fino", "type": "gift", "base_price": 30, "relation_bonus": 8, "preferred_by": ["nobles", "merchants", "soldiers"]},
+    {"id": "exotic_spice_gift", "name": "Especias Exóticas (regalo)", "type": "gift", "base_price": 35, "relation_bonus": 10, "preferred_by": ["cooks", "merchants", "nobles"]},
+    {"id": "iron_ingot", "name": "Lingote de Hierro", "type": "gift", "base_price": 15, "relation_bonus": 6, "preferred_by": ["blacksmiths", "soldiers", "builders"]}
+  ]
+}

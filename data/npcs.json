@@ -1,0 +1,334 @@
+{
+  "npcs": [
+    {
+      "id": "brok_blacksmith",
+      "name": "Brok",
+      "title": "Herrero de Crestahierro",
+      "kingdom": "valdhelm",
+      "location": "Crestahierro",
+      "social_tier": 1,
+      "profession": "blacksmith",
+      "description": "Herrero veterano con manos como garras de roca. Hosco al principio, leal a muerte una vez ganada su confianza.",
+      "personality": ["stoic", "loyal", "skilled"],
+      "gift_preferences": {
+        "loves": ["iron", "dark_steel", "gems"],
+        "likes": ["copper", "stone"],
+        "dislikes": ["wine", "flowers"],
+        "hates": ["poison", "exotic_spices"]
+      },
+      "initial_relation": 5,
+      "schedule": {
+        "morning": "working_forge",
+        "afternoon": "working_forge",
+        "evening": "tavern",
+        "night": "sleeping"
+      },
+      "dialogue_file": "data/dialogue/brok.json",
+      "unlocks_tier": null,
+      "required_relation_to_unlock_next": 50,
+      "next_tier_npcs": ["captain_helga"],
+      "can_teach": ["smithing_basic", "mining_tips"],
+      "can_offer_quests": true,
+      "position": {"x": 120, "y": 80}
+    },
+    {
+      "id": "marta_innkeeper",
+      "name": "Marta",
+      "title": "Tabernera de Puerto Dorado",
+      "kingdom": "kelmara",
+      "location": "Puerto Dorado",
+      "social_tier": 1,
+      "profession": "innkeeper",
+      "description": "Tabernera que sabe todo de todos. Primera fuente de rumores e información en Kelmara. Siempre amable, nunca juzga.",
+      "personality": ["chatty", "observant", "warm", "neutral"],
+      "gift_preferences": {
+        "loves": ["wine", "exotic_spices", "fine_wine"],
+        "likes": ["grain", "fish"],
+        "dislikes": ["weapons", "iron_ingot"],
+        "hates": ["poison"]
+      },
+      "initial_relation": 20,
+      "schedule": {
+        "morning": "preparing_tavern",
+        "afternoon": "serving_customers",
+        "evening": "serving_customers",
+        "night": "closing_tavern"
+      },
+      "dialogue_file": "data/dialogue/marta.json",
+      "unlocks_tier": null,
+      "required_relation_to_unlock_next": 40,
+      "next_tier_npcs": ["guildmaster_orin"],
+      "can_teach": ["local_knowledge", "cooking_basic"],
+      "can_offer_quests": true,
+      "position": {"x": 400, "y": 200}
+    },
+    {
+      "id": "captain_helga",
+      "name": "Helga",
+      "title": "Capitana de la Guardia de Valdhelm",
+      "kingdom": "valdhelm",
+      "location": "Crestahierro",
+      "social_tier": 2,
+      "profession": "guard_captain",
+      "description": "Capitana dura y directa. Solo respeta a los que demuestran su valía en combate o trabajo. No hay atajos con ella.",
+      "personality": ["strict", "fair", "martial"],
+      "gift_preferences": {
+        "loves": ["iron_ingot", "steel_sword"],
+        "likes": ["fine_wine", "health_potion_medium"],
+        "dislikes": ["flowers", "exotic_spices"],
+        "hates": ["poison_vial"]
+      },
+      "initial_relation": 0,
+      "unlock_condition": {"npc": "brok_blacksmith", "min_relation": 50},
+      "schedule": {
+        "morning": "patrol",
+        "afternoon": "training_soldiers",
+        "evening": "patrol",
+        "night": "sleeping"
+      },
+      "dialogue_file": "data/dialogue/helga.json",
+      "required_relation_to_unlock_next": 50,
+      "next_tier_npcs": ["lord_fenris"],
+      "can_teach": ["combat_basic", "guard_duties"],
+      "can_offer_quests": true,
+      "position": {"x": 140, "y": 70}
+    },
+    {
+      "id": "guildmaster_orin",
+      "name": "Orin",
+      "title": "Maestro Gremial de Puerto Dorado",
+      "kingdom": "kelmara",
+      "location": "Puerto Dorado",
+      "social_tier": 2,
+      "profession": "guild_master",
+      "description": "Controla el mercado de Kelmara. Todo es negocio. Se puede comprar su favoritismo, pero nunca su lealtad.",
+      "personality": ["shrewd", "materialistic", "calculated"],
+      "gift_preferences": {
+        "loves": ["gems", "fine_wine", "rare_gem"],
+        "likes": ["exotic_spice_gift", "pearls"],
+        "dislikes": ["iron_ingot", "bread"],
+        "hates": ["bouquet"]
+      },
+      "initial_relation": 0,
+      "unlock_condition": {"npc": "marta_innkeeper", "min_relation": 40},
+      "schedule": {
+        "morning": "counting_money",
+        "afternoon": "market_meeting",
+        "evening": "private_dinner",
+        "night": "sleeping"
+      },
+      "dialogue_file": "data/dialogue/orin.json",
+      "required_relation_to_unlock_next": 50,
+      "next_tier_npcs": ["lady_celeste"],
+      "can_teach": ["trading_advanced", "market_manipulation"],
+      "can_offer_quests": true,
+      "position": {"x": 420, "y": 190}
+    },
+    {
+      "id": "lord_fenris",
+      "name": "Fenris",
+      "title": "Lord de las Tierras Altas",
+      "kingdom": "valdhelm",
+      "location": "Crestahierro",
+      "social_tier": 3,
+      "profession": "noble_minor",
+      "description": "Terrateniente ambicioso con ojos en el trono. Puede ser el mayor aliado o el peor enemigo. La línea entre los dos es delgada.",
+      "personality": ["ambitious", "cunning", "unpredictable"],
+      "gift_preferences": {
+        "loves": ["dark_steel", "gems", "rare_gem"],
+        "likes": ["fine_wine", "elven_sword"],
+        "dislikes": ["grain", "bread"],
+        "hates": ["bouquet"]
+      },
+      "initial_relation": 0,
+      "unlock_condition": {"npc": "captain_helga", "min_relation": 50},
+      "schedule": {
+        "morning": "estate_management",
+        "afternoon": "court_attendance",
+        "evening": "private_meeting",
+        "night": "sleeping"
+      },
+      "dialogue_file": "data/dialogue/fenris.json",
+      "required_relation_to_unlock_next": 50,
+      "next_tier_npcs": ["royal_squire_valdhelm"],
+      "can_offer_quests": true,
+      "position": {"x": 130, "y": 60}
+    },
+    {
+      "id": "lady_celeste",
+      "name": "Lady Celeste",
+      "title": "Organizadora de la Corte de Kelmara",
+      "kingdom": "kelmara",
+      "location": "Puerto Dorado",
+      "social_tier": 3,
+      "profession": "noble_minor",
+      "description": "Organiza todos los eventos sociales de la corte. Conoce a todos. Una palabra suya puede abrir o cerrar puertas para siempre.",
+      "personality": ["social", "elegant", "strategic"],
+      "gift_preferences": {
+        "loves": ["pearls", "exotic_spice_gift", "rare_gem"],
+        "likes": ["fine_wine", "bouquet"],
+        "dislikes": ["iron_ingot", "cooked_fish"],
+        "hates": ["poison_vial"]
+      },
+      "initial_relation": 0,
+      "unlock_condition": {"npc": "guildmaster_orin", "min_relation": 50},
+      "schedule": {
+        "morning": "social_visits",
+        "afternoon": "event_planning",
+        "evening": "court_dinner",
+        "night": "sleeping"
+      },
+      "dialogue_file": "data/dialogue/celeste.json",
+      "required_relation_to_unlock_next": 50,
+      "next_tier_npcs": ["royal_secretary_kelmara"],
+      "can_offer_quests": true,
+      "position": {"x": 410, "y": 210}
+    },
+    {
+      "id": "prince_halvar",
+      "name": "Halvar",
+      "title": "Príncipe de Valdhelm",
+      "kingdom": "valdhelm",
+      "location": "Crestahierro",
+      "social_tier": 5,
+      "profession": "royalty",
+      "description": "El hijo diplomático del rey. Quiere evitar la guerra con Ashenmoor. Valora la inteligencia y la diplomacia sobre la fuerza bruta.",
+      "personality": ["diplomatic", "intelligent", "cautious"],
+      "gift_preferences": {
+        "loves": ["rare_gem", "elven_staff", "magic_sap"],
+        "likes": ["fine_wine", "exotic_spice_gift"],
+        "dislikes": ["iron_ingot"],
+        "hates": ["poison_vial"]
+      },
+      "initial_relation": 0,
+      "unlock_condition": {"tier_required": 4, "kingdom": "valdhelm"},
+      "romanceable": true,
+      "romance_conditions": {"min_relation": 75, "social_tier_required": 4, "kingdom_relation_required": 20},
+      "schedule": {
+        "morning": "study",
+        "afternoon": "court_duties",
+        "evening": "diplomatic_meetings",
+        "night": "sleeping"
+      },
+      "dialogue_file": "data/dialogue/halvar.json",
+      "can_offer_quests": true,
+      "position": {"x": 150, "y": 50}
+    },
+    {
+      "id": "princess_sigrid",
+      "name": "Sigrid",
+      "title": "Princesa Guerrera de Valdhelm",
+      "kingdom": "valdhelm",
+      "location": "Crestahierro",
+      "social_tier": 5,
+      "profession": "royalty",
+      "description": "La hija guerrera del rey. Quiere el trono. Solo respeta a quienes demuestren fuerza excepcional en batalla.",
+      "personality": ["fierce", "proud", "decisive"],
+      "gift_preferences": {
+        "loves": ["dark_steel_sword", "dark_steel_armor", "strength_potion"],
+        "likes": ["iron_sword", "fine_wine"],
+        "dislikes": ["bouquet", "exotic_spice_gift"],
+        "hates": ["poison_vial"]
+      },
+      "initial_relation": 0,
+      "unlock_condition": {"tier_required": 4, "kingdom": "valdhelm"},
+      "romanceable": true,
+      "romance_conditions": {"min_relation": 75, "combat_victories_required": 20, "social_tier_required": 4},
+      "schedule": {
+        "morning": "training",
+        "afternoon": "sparring",
+        "evening": "strategy_planning",
+        "night": "sleeping"
+      },
+      "dialogue_file": "data/dialogue/sigrid.json",
+      "can_offer_quests": true,
+      "position": {"x": 155, "y": 50}
+    },
+    {
+      "id": "prince_dorian",
+      "name": "Dorian",
+      "title": "Príncipe de Kelmara",
+      "kingdom": "kelmara",
+      "location": "Puerto Dorado",
+      "social_tier": 5,
+      "profession": "royalty",
+      "description": "Parece superficial y frívolo, pero esconde una mente estratégica. Secretamente inteligente y observador.",
+      "personality": ["charming", "hidden_depth", "observant"],
+      "gift_preferences": {
+        "loves": ["fine_wine", "exotic_spice_gift", "rare_gem"],
+        "likes": ["pearls", "bouquet"],
+        "dislikes": ["iron_ingot"],
+        "hates": ["poison_vial"]
+      },
+      "initial_relation": 0,
+      "unlock_condition": {"tier_required": 4, "kingdom": "kelmara"},
+      "romanceable": true,
+      "romance_conditions": {"min_relation": 75, "social_tier_required": 4, "charisma_required": 15},
+      "schedule": {
+        "morning": "late_sleeping",
+        "afternoon": "social_events",
+        "evening": "parties",
+        "night": "private_study"
+      },
+      "dialogue_file": "data/dialogue/dorian.json",
+      "can_offer_quests": true,
+      "position": {"x": 415, "y": 195}
+    },
+    {
+      "id": "king_thandor",
+      "name": "Thandor IV",
+      "title": "Rey de Valdhelm",
+      "kingdom": "valdhelm",
+      "location": "Crestahierro",
+      "social_tier": 6,
+      "profession": "monarch",
+      "description": "Anciano y enfermo. Su voluntad puede ser influenciada por quienes le rodean. Sus decisiones dependen de quién le aconseja.",
+      "personality": ["wise_but_frail", "traditional", "influenced_by_advisors"],
+      "gift_preferences": {
+        "loves": ["dark_steel", "gems"],
+        "likes": ["fine_wine"],
+        "dislikes": [],
+        "hates": ["poison"]
+      },
+      "initial_relation": 0,
+      "unlock_condition": {"tier_required": 5, "kingdom": "valdhelm"},
+      "schedule": {
+        "morning": "court_audience",
+        "afternoon": "resting",
+        "evening": "advisor_meetings",
+        "night": "sleeping"
+      },
+      "dialogue_file": "data/dialogue/thandor.json",
+      "can_offer_quests": true,
+      "position": {"x": 145, "y": 45}
+    },
+    {
+      "id": "king_aldric",
+      "name": "Aldric",
+      "title": "Rey Mercader de Kelmara",
+      "kingdom": "kelmara",
+      "location": "Puerto Dorado",
+      "social_tier": 6,
+      "profession": "monarch",
+      "description": "Pragmático y ambicioso. Todo tiene un precio, incluso su lealtad. Respeta el poder económico más que el militar.",
+      "personality": ["pragmatic", "ambitious", "transactional"],
+      "gift_preferences": {
+        "loves": ["gems", "pearls", "rare_gem"],
+        "likes": ["fine_wine", "exotic_spice_gift"],
+        "dislikes": [],
+        "hates": []
+      },
+      "initial_relation": 0,
+      "unlock_condition": {"tier_required": 5, "kingdom": "kelmara"},
+      "schedule": {
+        "morning": "trade_meetings",
+        "afternoon": "court_audience",
+        "evening": "private_negotiations",
+        "night": "sleeping"
+      },
+      "dialogue_file": "data/dialogue/aldric.json",
+      "can_offer_quests": true,
+      "position": {"x": 405, "y": 205}
+    }
+  ]
+}

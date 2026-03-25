@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3 uid="uid://main_scene"]
+
+[ext_resource type="Script" path="res://scripts/world/world_map.gd" id="1_worldmap"]
+[ext_resource type="PackedScene" path="res://scenes/characters/player/Player.tscn" id="2_player"]
+
+[node name="Main" type="Node2D"]
+
+[node name="WorldMap" type="Node2D" parent="." script=ExtResource("1_worldmap")]
+
+[node name="TileMap" type="TileMapLayer" parent="WorldMap"]
+tile_set = null
+texture_filter = 1
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector2(160, 90)
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+zoom = Vector2(3, 3)
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="HUD" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
